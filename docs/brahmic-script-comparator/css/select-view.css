@@ -1,0 +1,27 @@
+.selector-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 0.5rem;
+    width: 30%;
+    margin-bottom: 1rem;
+}
+
+.selector-container label {
+    grid-column: 1 / 1;
+    display: inline;
+    align-content: center;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    cursor: default;
+}
+
+.selector-container select {
+    grid-column: 2 / 3;
+    min-width: 12rem;
+    padding: 0.35rem 0.5rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    background: var(--color-bg);
+    max-height: 1.3em; /* avoids height change caused by Tibetan */
+    box-sizing: content-box;
+}

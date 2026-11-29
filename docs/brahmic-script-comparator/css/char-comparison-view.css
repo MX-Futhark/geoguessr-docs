@@ -1,0 +1,39 @@
+.char-comparison {
+    flex: 1 1 auto;
+    width: 100%;
+    padding: 0.3rem 0.25rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.15rem;
+    min-height: 2.75rem;
+    width: 100%;
+    position: relative;
+}
+
+.char-comparison-sep {
+    line-height: 0;
+}
+
+.char-comparison-sep .cell-latin {
+    position: relative;
+    z-index: 1;
+    background: var(--color-bg);
+    border: 2px solid var(--color-bg);
+}
+
+table li:hover .char-comparison-sep .cell-latin {
+    background: var(--color-surface);
+    border: 2px solid var(--color-surface)
+}
+
+.char-comparison-sep::before {
+    content: '';
+    display: inline-block;
+    position: absolute;
+    border-top: 1px dotted var(--color-border);
+    left: 0.5em;
+    width: calc(100% - 1em);
+    margin-top: 0.4em;
+}

@@ -1,0 +1,54 @@
+:root {
+    --color-bg: #ffffff;
+    --color-border: #808080;
+    --color-active: #2563ee;
+    --color-active-bg: #dbeaff;
+    --color-text-main: #181818;
+    --color-text-secondary: #3f3f3f;
+    --color-header: #f0f0f0;
+    --color-surface: #f4f4f5;
+    --color-track: #c0c0c0;
+    --spacing-unit: 0.75rem;
+    --radius: 6px;
+
+    scrollbar-color: var(--color-track) var(--color-bg);
+    scrollbar-width: thin;
+}
+
+:root.dark {
+    --color-bg: #191919;
+    --color-border: #7f7f7f;
+    --color-active: #699be5;
+    --color-active-bg: #212d3d;
+    --color-text-main: #e5e5e5;
+    --color-text-secondary: #a1a1a1;
+    --color-header: #252525;
+    --color-surface: #222222;
+    --color-track: #4e4e4e;
+}
+
+*, ::before, ::after {
+    box-sizing: border-box;
+    font-family: ui-sans-serif, system-ui, 'Noto Sans', 'Segoe UI', sans-serif;
+    color: var(--color-text-main);
+}
+
+body {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.45;
+    background-color: var(--color-bg);
+}
+
+.empty-char {
+    color: var(--color-border);
+}
+
+/* The default Tibetan font on Windows is unusable */
+.node-value[data-script="Tibetan"],
+.cell-brahmic[data-script="Tibetan"] {
+    font-family: 'Noto Serif Tibetan', serif;
+    /* This font is visibly offset upwards */
+    margin-top: 0.5rem;
+    margin-bottom: -0.5rem;
+}

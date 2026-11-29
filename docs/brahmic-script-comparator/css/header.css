@@ -1,0 +1,85 @@
+header {
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+    padding: 0.5rem var(--spacing-unit);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    width: 100%;
+}
+
+.header-title {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-width: 0;
+}
+
+.header-title h1 {
+    margin: 0;
+    font-size: 1.15rem;
+    font-weight: bold;
+}
+
+.page-help {
+    position: relative;
+    display: inline-flex;
+    flex-shrink: 0;
+    cursor: help;
+    outline: none;
+}
+
+.page-help-icon::before {
+    content: '?';
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.15rem;
+    height: 1.15rem;
+    border: 1.5px solid var(--color-border);
+    border-radius: 50%;
+    font-size: 0.68rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--color-border);
+    background: var(--color-bg);
+    user-select: none;
+}
+
+.page-help-tooltip {
+    position: absolute;
+    z-index: 20;
+    top: calc(100% + 0.45rem);
+    left: 0;
+    width: min(40rem, calc(100vw - 2rem));
+    padding: 0.65rem 0.75rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    background: var(--color-bg);
+    box-shadow: 0 4px 14px rgba(24, 24, 27, 0.12);
+    font-size: 0.8rem;
+    font-weight: 400;
+    line-height: 1.45;
+    text-align: justify;
+    pointer-events: none;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.12s ease, visibility 0.12s ease;
+}
+
+.page-help-tooltip p {
+    margin: 0;
+    color: var(--color-text-secondary);
+}
+
+.page-help-tooltip p + p {
+    margin-top: 0.55rem;
+}
+
+.page-help:hover .page-help-tooltip,
+.page-help:focus-visible .page-help-tooltip {
+    opacity: 1;
+    visibility: visible;
+}
